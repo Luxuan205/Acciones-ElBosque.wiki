@@ -1,0 +1,1 @@
+Diagramas de procesos de negocio. Todos los procesos propios del flujo de negocio.

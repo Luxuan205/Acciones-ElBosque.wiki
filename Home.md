@@ -20,7 +20,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 * [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26443688/requerimientos_acciones_elbosque.docx)
 
 * [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
-* [Product & Sprint Backlog (Historias de Usuario y Estimaciones)]()
+* [Product & Sprint Backlog (Historias de Usuario y Estimaciones)](https://github.com/user-attachments/files/26445127/Historias_Usuario_AccionesElBosque.1.docx)
 
 ### 🏛️ 2. Diseño y Arquitectura
 * [Estilo Arquitectónico Seleccionado]()

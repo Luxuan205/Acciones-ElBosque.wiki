@@ -9,7 +9,7 @@ Bienvenido a la sección de procesos de negocio. Aquí se documentan todos los f
 
 | Proceso | Descripción | Recurso |
 | :--- | :--- | :---: |
-| **👤 Registro de Usuarios** | Flujo inicial para la creación de credenciales y validación básica de identidad. | [📄 Ver PDF](https://github.com/user-attachments/files/26129165/Registro.de.Usuarios.pdf) |
+| **👤 Registro de Usuarios** | Flujo inicial para la creación de credenciales y validación básica de identidad. | [📄 Ver PDF] (https://github.com/user-attachments/files/26439350/Registro.de.Usuarios.pdf)|
 | **🏁 Registro Onboarding** | Proceso detallado de bienvenida, configuración inicial y tutoriales para nuevos usuarios. | [📄 Ver PDF](https://github.com/user-attachments/files/26129161/Registro.Onboarding.pdf) |
 | **⚙️ Gestión de Perfil** | Flujos para la actualización de datos personales, seguridad y preferencias del usuario. | [📄 Ver PDF](https://github.com/user-attachments/files/26129145/Gestión.De.Perfil.pdf) |
 

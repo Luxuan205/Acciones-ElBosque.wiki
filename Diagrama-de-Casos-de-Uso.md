@@ -8,6 +8,10 @@ Esta página contiene la representación de los actores y sus interacciones con 
 Puedes visualizar, hacer zoom y explorar el diagrama completo directamente en la herramienta de diseño:
 * 👉 **[Ver Diagrama Interactivo en Lucidchart](https://lucid.app/lucidchart/1c1932b3-a04a-4a79-ac8f-61d2a0b157b1/edit?viewport_loc=-4578%2C-2944%2C13468%2C6873%2C0_0&invitationId=inv_dff5c09a-8ac4-419b-a877-7aa900caef77)**
 
+## 🔗 Diagrama en Archivo PDF
+También puedes descargar el diagrama de casos de uso directamente del sisguiente enlace.
+**[👉](https://github.com/user-attachments/files/26441342/Diagrama.en.blanco.-.Pagina.1.pdf)**
+
 ---
 
 ## 👥 Actores del Sistema

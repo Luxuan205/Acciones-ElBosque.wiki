@@ -17,7 +17,8 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 * [Estructura de Desglose del Trabajo de alto nivel (EDT / WBS)]((https://github.com/user-attachments/files/26442469/Diagrama.EDT.-.Page.1.pdf)
 )
 * [Matriz de Interesados](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Matriz-de-Interesados)
-* [Requerimientos Funcionales y No Funcionales]()
+* [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26443688/requerimientos_acciones_elbosque.docx)
+
 * [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
 * [Product & Sprint Backlog (Historias de Usuario y Estimaciones)]()
 

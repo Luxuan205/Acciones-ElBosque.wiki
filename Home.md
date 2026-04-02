@@ -15,7 +15,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 
 ### 🏁 1. Gestión y Análisis de Requerimientos
 * [Estructura de Desglose del Trabajo (EDT / WBS)]()
-* [Matriz de Interesados]()
+* [Matriz de Interesados](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Matriz-de-Interesados)
 * [Requerimientos Funcionales y No Funcionales]()
 * [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
 * [Product & Sprint Backlog (Historias de Usuario y Estimaciones)]()

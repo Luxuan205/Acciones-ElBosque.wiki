@@ -10,7 +10,7 @@ Puedes visualizar, hacer zoom y explorar el diagrama completo directamente en la
 
 ## 🔗 Diagrama en Archivo PDF
 También puedes descargar el diagrama de casos de uso directamente del sisguiente enlace.
-**[👉](https://github.com/user-attachments/files/26441342/Diagrama.en.blanco.-.Pagina.1.pdf)**
+**[👉 Descargar Archivo](https://github.com/user-attachments/files/26441342/Diagrama.en.blanco.-.Pagina.1.pdf)**
 
 ---
 

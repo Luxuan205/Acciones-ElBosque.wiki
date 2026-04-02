@@ -18,7 +18,8 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 )
 * [Matriz de Interesados](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Matriz-de-Interesados)
 
-* [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26449693/requerimientos_acciones_elbosque.1.docx)
+* [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26450481/requerimientos_acciones_elbosque.1.docx)
+
 
 * [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
 * [Product & Sprint Backlog (Historias de Usuario y Estimaciones)](https://github.com/user-attachments/files/26445127/Historias_Usuario_AccionesElBosque.1.docx)

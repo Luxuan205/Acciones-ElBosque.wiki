@@ -6,9 +6,9 @@ Bienvenido a la documentación oficial de **Acciones ElBosque**, una plataforma 
 
 Este espacio contiene el registro detallado de todo el proceso de ingeniería de software aplicado para concebir, diseñar y desplegar la solución.
 ---
-### Documento de Enunciado del Proyecto
-[📄](https://github.com/user-attachments/files/26441794/Proyecto.ISW2.2025.1.pdf)
+### Documento de Enunciado del Proyecto: [📄](https://github.com/user-attachments/files/26441794/Proyecto.ISW2.2025.1.pdf)
 
+### Acta de Constitución del Proyecto: [📄]
 ---
 
 ## 📌 Tabla de Contenidos

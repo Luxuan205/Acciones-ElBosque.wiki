@@ -35,8 +35,3 @@ Bienvenido a la sección de procesos de negocio. Aquí se documentan todos los f
 | **🖥️ Monitoreo de Bolsa** | Vigilancia activa de los movimientos del mercado, alertas y sincronización de datos en tiempo real. | [📄 Ver PDF](https://github.com/user-attachments/files/26129175/Monitoreo.de.Bolsa.pdf) |
 
 ---
-
-## 💡 ¿Cómo leer estos diagramas?
-1. Los diagramas están modelados bajo el estándar **BPMN 2.0**.
-2. Los carriles (*lanes*) representan los roles o sistemas involucrados en cada paso.
-3. Para proponer cambios en alguno de estos flujos, por favor abre un *Issue* con la etiqueta `refactor-proceso` detallando el diagrama afectado.

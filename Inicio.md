@@ -16,7 +16,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 * [Estructura de Desglose del Trabajo (EDT / WBS)]()
 * [Matriz de Interesados]()
 * [Requerimientos Funcionales y No Funcionales]()
-* [Modelización de Casos de Uso (UML)]()
+* [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
 * [Product & Sprint Backlog (Historias de Usuario y Estimaciones)]()
 
 ### 🏛️ 2. Diseño y Arquitectura

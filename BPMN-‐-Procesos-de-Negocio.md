@@ -31,7 +31,7 @@ Bienvenido a la sección de procesos de negocio. Aquí se documentan todos los f
 
 | Proceso | Descripción | Recurso |
 | :--- | :--- | :---: |
-| **⚖️ Cumplimiento Normativo** | Validaciones legales, políticas KYC/AML y auditoría de las operaciones de los usuarios. | [📄 Ver PDF](https://github.com/user-attachments/files/26129167/Cumplimiento.Normativo.pdf) |
+| **⚖️ Cumplimiento Normativo** | Validaciones legales, políticas y auditoría de las operaciones de los usuarios. | [📄 Ver PDF](https://github.com/user-attachments/files/26129167/Cumplimiento.Normativo.pdf) |
 | **🖥️ Monitoreo de Bolsa** | Vigilancia activa de los movimientos del mercado, alertas y sincronización de datos en tiempo real. | [📄 Ver PDF](https://github.com/user-attachments/files/26129175/Monitoreo.de.Bolsa.pdf) |
 
 ---

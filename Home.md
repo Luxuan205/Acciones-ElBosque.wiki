@@ -26,7 +26,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 ### 🏛️ 2. Diseño y Arquitectura
 * [Estilo Arquitectónico Seleccionado]()
 * [Diagramas de Arquitectura (Modelo C4 & UML)]()
-* [Prototipos de Interfaz (Figma)]()
+* [Prototipos de Interfaz (Mockups)]()
 
 ### 💻 3. Implementación y DevOps
 * [Estrategia de Ramas en Git (Gitflow Básico)]()

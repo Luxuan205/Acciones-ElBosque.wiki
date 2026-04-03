@@ -14,8 +14,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 ## 📌 Tabla de Contenidos
 
 ### 🏁 1. Gestión y Análisis de Requerimientos
-* [Estructura de Desglose del Trabajo de alto nivel (EDT / WBS)]((https://github.com/user-attachments/files/26442469/Diagrama.EDT.-.Page.1.pdf)
-)
+* [Estructura de Desglose del Trabajo de alto nivel (EDT / WBS)](https://github.com/user-attachments/files/26442469/Diagrama.EDT.-.Page.1.pdf)
 * [Matriz de Interesados](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Matriz-de-Interesados)
 
 * [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26450481/requerimientos_acciones_elbosque.1.docx)

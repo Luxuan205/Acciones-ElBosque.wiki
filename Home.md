@@ -22,7 +22,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 * [Product & Sprint Backlog (Historias de Usuario y Estimaciones)](https://github.com/user-attachments/files/26445127/Historias_Usuario_AccionesElBosque.1.docx)
 
 ### 🏛️ 2. Diseño y Arquitectura
-* [Escenarios de Calidad y Tácticas de Arquitectura](https://github.com/user-attachments/files/26451061/Documento.de.Arquitectura.docx)
+* [Escenarios de Calidad y Tácticas de Arquitectura](https://github.com/user-attachments/files/26473520/Escenarios.de.Calidad.docx)
 * [Estilo Arquitectónico Seleccionado]()
 * [Diagramas de Arquitectura (Modelo C4 & UML)]()
 * [Prototipos de Interfaz (Mockups)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Prototipos-de-Interfaz-(Mockups))

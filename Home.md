@@ -16,10 +16,8 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 ### 🏁 1. Gestión y Análisis de Requerimientos
 * [Estructura de Desglose del Trabajo de alto nivel (EDT / WBS)](https://github.com/user-attachments/files/26442469/Diagrama.EDT.-.Page.1.pdf)
 * [Matriz de Interesados](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Matriz-de-Interesados)
-
+* [Procesos de Negocio - BPMN](https://github.com/Luxuan205/Acciones-ElBosque/wiki/BPMN-%E2%80%90-Procesos-de-Negocio)
 * [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26450481/requerimientos_acciones_elbosque.1.docx)
-
-
 * [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
 * [Product & Sprint Backlog (Historias de Usuario y Estimaciones)](https://github.com/user-attachments/files/26445127/Historias_Usuario_AccionesElBosque.1.docx)
 

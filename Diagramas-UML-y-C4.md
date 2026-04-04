@@ -35,17 +35,3 @@ Estructura estática del sistema mostrando las clases, sus atributos, métodos y
 ### 🔄 Diagrama de Secuencia
 Muestra la interacción entre objetos en un orden secuencial de tiempo.
 * 🔗 [Ver Diagrama de Secuencia](./UML-Secuencia)
-
----
-
-## 🛠️ Ejemplos de Renderizado (Mermaid.js)
-*Tip: Puedes usar el siguiente código directamente en tus páginas de la Wiki para que GitHub dibuje los diagramas automáticamente.*
-
-### Ejemplo de C4 (Contexto simplificado)
-```mermaid
-graph TD
-    User([Usuario/Cliente]) -->|Usa| System[Nuestro Sistema de Software]
-    System -->|Envía notificaciones| EmailSys[Sistema de Correo Externo]
-    
-    style System fill:#1168bd,stroke:#0b4884,color:#fff
-    style EmailSys fill:#666,stroke:#333,color:#fff

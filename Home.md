@@ -19,23 +19,23 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 * [Procesos de Negocio - BPMN](https://github.com/Luxuan205/Acciones-ElBosque/wiki/BPMN-%E2%80%90-Procesos-de-Negocio)
 * [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26469554/requerimientos_acciones_elbosque.1.docx)
 * [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
-* [Product & Sprint Backlog (Historias de Usuario y Estimaciones)](https://github.com/user-attachments/files/26445127/Historias_Usuario_AccionesElBosque.1.docx)
+* [Product & Sprint Backlog (Historias de Usuario y Estimaciones)]
 
 ### 🏛️ 2. Diseño y Arquitectura
 * [Escenarios de Calidad y Tácticas de Arquitectura](https://github.com/user-attachments/files/26473520/Escenarios.de.Calidad.docx)
-* [Estilo Arquitectónico Seleccionado]()
-* [Diagramas de Arquitectura (Modelo C4 & UML)]()
+* [Estilo Arquitectónico Seleccionado]
+* [Diagramas de Arquitectura (Modelo C4 & UML)]
 * [Prototipos de Interfaz (Mockups)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Prototipos-de-Interfaz-(Mockups))
 
 ### 💻 3. Implementación y DevOps
-* [Estrategia de Ramas en Git (Gitflow Básico)]()
-* [Pipeline de CI/CD (GitHub Actions)]()
-* [Centralización de Logs y Trazabilidad (Splunk / ElasticSearch)]()
+* [Estrategia de Ramas en Git (Gitflow Básico)]
+* [Pipeline de CI/CD (GitHub Actions)]
+* [Centralización de Logs y Trazabilidad (Splunk / ElasticSearch)]
 
 ### 🧪 4. Pruebas, Validación y Calidad
-* [Estrategia de Pruebas Unitarias y de Integración]()
-* [Reporte de Pruebas de Carga (JMeter)]()
-* [Análisis Estático de Código (SonarCloud)]()
+* [Estrategia de Pruebas Unitarias y de Integración]
+* [Reporte de Pruebas de Carga (JMeter)]
+* [Análisis Estático de Código (SonarCloud)]
 
 ---
 

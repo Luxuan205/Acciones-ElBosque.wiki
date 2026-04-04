@@ -24,6 +24,10 @@ Muestra las partes internas de los contenedores y cómo interactúan entre sí.
 ## 📊 Diagramas UML (Diseño Detallado)
 Modelado estándar para especificar, visualizar y documentar los artefactos del sistema.
 
+### ❒ Diagrama de Despliegue
+Representación de arquitectura física de un sistema de software.
+* 🔗 [Ver Casos de Uso](https://github.com/user-attachments/files/26485033/Diagrama.de.Despliegue.pdf)
+
 ### 👤 Diagramas de Casos de Uso
 Representación de las funciones del sistema y los actores que interactúan con él.
 * 🔗 [Ver Casos de Uso](./UML-Casos-De-Uso)

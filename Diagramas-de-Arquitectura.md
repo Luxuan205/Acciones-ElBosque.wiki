@@ -35,7 +35,7 @@ Representación de los componentes de un sistema y la lógica de interacción en
 
 ### 👤 Diagramas de Casos de Uso
 Representación de las funciones del sistema y los actores que interactúan con él.
-* 🔗 [Ver Casos de Uso]
+* 🔗 [Ver Casos de Uso](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
 
 ### 🧩 Diagrama de Clases
 Estructura estática del sistema mostrando las clases, sus atributos, métodos y las relaciones entre ellas.

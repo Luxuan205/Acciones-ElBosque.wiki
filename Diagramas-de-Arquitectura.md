@@ -9,7 +9,8 @@ El modelo C4 nos permite abstraer la arquitectura en diferentes niveles de detal
 
 ### Nivel 1: Diagrama de Contexto
 Muestra el sistema en su totalidad y cómo interactúa con los usuarios y otros sistemas externos.
-* 🔗 [Ver Página Detallada del Contexto]
+* 🔗 [Ver Página Detallada del Contexto](https://github.com/user-attachments/files/26491129/Diagrama.de.contexto.-.Page.1.pdf)
+
 
 ### Nivel 2: Diagrama de Contenedores
 Desglosa el sistema en contenedores (aplicaciones web, móviles, bases de datos, etc.).

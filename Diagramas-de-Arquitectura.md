@@ -25,11 +25,11 @@ Modelado estándar para especificar, visualizar y documentar los artefactos del 
 
 ### ❒ Diagrama de Despliegue
 Representación de arquitectura física de un sistema de software.
-* 🔗 [Ver Diagrama de Despliegue](https://github.com/user-attachments/files/26486423/Diagrama.de.Despliegue.UML.pdf)
+* 🔗 [Ver Diagrama de Despliegue]
 
 ### 🔌Diagrama de Componentes UML
 Representación de los componentes de un sistema y la lógica de interacción entre estos.
-* 🔗 [Ver Diagrama de Componentes](https://github.com/user-attachments/files/26486438/Diagrama.de.Componentes.UML.pdf)
+* 🔗 [Ver Diagrama de Componentes]
 
 
 ### 👤 Diagramas de Casos de Uso

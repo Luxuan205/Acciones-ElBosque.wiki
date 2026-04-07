@@ -24,7 +24,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 ### 🏛️ 2. Diseño y Arquitectura
 * [Escenarios de Calidad y Tácticas de Arquitectura](https://github.com/user-attachments/files/26473520/Escenarios.de.Calidad.docx)
 * [Estilo Arquitectónico Seleccionado]
-* [Diagramas de Arquitectura (Modelo C4 & UML)]
+* [Diagramas de Arquitectura (Modelo C4 & UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagramas-de-Arquitectura)
 * [Prototipos de Interfaz (Mockups)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Prototipos-de-Interfaz-(Mockups))
 
 ### 💻 3. Implementación y DevOps

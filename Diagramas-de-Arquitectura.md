@@ -3,18 +3,10 @@
 Bienvenido a la sección de arquitectura de nuestro proyecto. Aquí encontrarás la representación visual del sistema utilizando el estándar **UML** para el diseño detallado y el modelo **C4** para la arquitectura de software.
 
 ---
-
-## 🏗️ Modelo C4 (Arquitectura del Sistema)
-El modelo C4 nos permite abstraer la arquitectura en diferentes niveles de detalle, ideal tanto para negocio como para desarrolladores.
-
-### Nivel 1: Diagrama de Contexto
+Diagrama de Contexto
 Muestra el sistema en su totalidad y cómo interactúa con los usuarios y otros sistemas externos.
 * 🔗 [Ver Página Detallada del Contexto](https://github.com/user-attachments/files/26491129/Diagrama.de.contexto.-.Page.1.pdf)
 
----
-
-## 📊 Diagramas UML
-Modelado estándar para especificar, visualizar y documentar los artefactos del sistema.
 
 ### ❒ Diagrama de Despliegue
 Representación de arquitectura física de un sistema de software.

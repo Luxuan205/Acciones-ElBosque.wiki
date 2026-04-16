@@ -33,7 +33,9 @@ Representación de arquitectura física de un sistema de software.
 Representación de los componentes de un sistema y la lógica de interacción entre estos.
 * 🔗 [Ver Diagrama de Componentes](https://github.com/user-attachments/files/26758224/Diagrama.en.blanco.-.Pagina.1.1.pdf)
 
-* 🔗 [Ver Diagrama de Componentes (Bound Execution Times con Circuit Breaker)]
+#### Rendimiento
+
+*Bound Execution Time con Circuit Breaker*
 <img alt="Diagrama en blanco - Página 1 (28)" src="https://github.com/user-attachments/assets/4caee896-7e5e-449d-8b16-25f640b32b16" />
 
 

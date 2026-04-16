@@ -26,7 +26,8 @@ Modelado estándar para especificar, visualizar y documentar los artefactos del 
 
 ### ❒ Diagrama de Despliegue
 Representación de arquitectura física de un sistema de software.
-* 🔗 [Ver Diagrama de Despliegue](https://github.com/user-attachments/files/26491011/Diagrama.de.Despliegue.2.pdf)
+* 🔗 [Ver Diagrama de Despliegue](https://github.com/user-attachments/files/26772380/Diagrama.en.blanco.-.Pagina.1.3.pdf)
+
 
 #### Rendimiento
 *Introduce Concurrency (Vista de Concurrencia)*

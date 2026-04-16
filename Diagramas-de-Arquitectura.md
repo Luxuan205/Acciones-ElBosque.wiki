@@ -28,12 +28,18 @@ Modelado estándar para especificar, visualizar y documentar los artefactos del 
 Representación de arquitectura física de un sistema de software.
 * 🔗 [Ver Diagrama de Despliegue](https://github.com/user-attachments/files/26491011/Diagrama.de.Despliegue.2.pdf)
 
-### Rendimiento
+#### Rendimiento
 *Introduce Concurrency (Vista de Concurrencia)*
 <img alt="Diagrama en blanco - Página 1 (30)" src="https://github.com/user-attachments/assets/8d7174b3-52af-4d0e-a2e7-acc7cd5e22cb" />
 
 *Maintain Multiple Copies of Data*
 <img alt="Diagrama en blanco - Página 1 (44)" src="https://github.com/user-attachments/assets/52367ed3-3d3d-47fd-9886-1b1cee6d0668" />
+
+#### Disponibilidad
+
+*Active Redundancy*
+<img alt="Diagrama en blanco - Página 1 (36)" src="https://github.com/user-attachments/assets/7fa26bd8-12da-4cf1-ace3-acc2ed8b8cfd" />
+
 
 
 ### 🔌Diagrama de Componentes UML
@@ -57,8 +63,6 @@ Representación de los componentes de un sistema y la lógica de interacción en
 *Condition Monitoring con Monitoreo de Logs*
 <img alt="Diagrama en blanco - Página 1 (35)" src="https://github.com/user-attachments/assets/4d402b81-5afd-4c77-8a90-344446ae21af" />
 
-*Active Redundancy*
-<img alt="Diagrama en blanco - Página 1 (36)" src="https://github.com/user-attachments/assets/7fa26bd8-12da-4cf1-ace3-acc2ed8b8cfd" />
 
 #### Seguridad
 

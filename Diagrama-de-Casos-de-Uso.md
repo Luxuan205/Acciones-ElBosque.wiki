@@ -29,4 +29,7 @@ El ecosistema está compuesto por los siguientes roles que interactúan con la p
 * `<<extend>>`: Relación que indica un flujo opcional o condicional que añade pasos al caso de uso base.
 ---
 ## Especificaciones Casos de Uso
-* **Generar Reportes**
+* **[Generar Reportes](https://github.com/user-attachments/files/26799227/EspecificacionCasoUso_Generar_Reportes.xlsx)**
+* **[Consultar Portafolio](https://github.com/user-attachments/files/26799232/EspecificacionCasoUso_ConsultarPortafolio.xlsx)**
+* **[Iniciar Sesión](https://github.com/user-attachments/files/26799247/EspecificacionCasoUso_IniciarSesion.xlsx)**
+* **[Comprar Acciones](https://github.com/user-attachments/files/26799241/EspecificacionCasoUso_ComprarAcciones.xlsx)**

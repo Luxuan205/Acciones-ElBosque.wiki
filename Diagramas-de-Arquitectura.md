@@ -30,7 +30,8 @@ Representación de arquitectura física de un sistema de software.
 
 ### Rendimiento
 *Introduce Concurrency (Vista de Concurrencia)*
-<img alt="Diagrama en blanco - Página 1 (29)" src="https://github.com/user-attachments/assets/a06346cc-4d88-42d5-bdf6-e1bbe0c7ebd8" />
+<img alt="Diagrama en blanco - Página 1 (30)" src="https://github.com/user-attachments/assets/8d7174b3-52af-4d0e-a2e7-acc7cd5e22cb" />
+
 
 
 ### 🔌Diagrama de Componentes UML

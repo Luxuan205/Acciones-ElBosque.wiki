@@ -27,3 +27,6 @@ El ecosistema está compuesto por los siguientes roles que interactúan con la p
 ## 📌 Convenciones del Diagrama
 * `<<include>>`: Relación que indica que un caso de uso es obligatorio para la ejecución de otro (ej. Consultar Información requiere Consultar Mercados).
 * `<<extend>>`: Relación que indica un flujo opcional o condicional que añade pasos al caso de uso base.
+---
+## Especificaciones Casos de Uso
+* **Generar Reportes**

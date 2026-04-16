@@ -9,6 +9,8 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 ### Documento de Enunciado del Proyecto: [📄](https://github.com/user-attachments/files/26441794/Proyecto.ISW2.2025.1.pdf)
 
 ### Acta de Constitución del Proyecto: [📄]((https://github.com/user-attachments/files/26792484/acta_constitucion_proyecto.1.docx))
+
+### Informe de Ingeniería: [📄](https://github.com/user-attachments/files/26798885/Informe.de.Ingenieria.2025-2.2.docx)
 ---
 
 ## 📌 Tabla de Contenidos

@@ -43,6 +43,43 @@ Representación de los componentes de un sistema y la lógica de interacción en
 *Bound Execution Time con Circuit Breaker*
 <img alt="Diagrama en blanco - Página 1 (28)" src="https://github.com/user-attachments/assets/4caee896-7e5e-449d-8b16-25f640b32b16" />
 
+*Maintain Multiple Copies of Data*
+<img alt="Diagrama en blanco - Página 1 (31)" src="https://github.com/user-attachments/assets/aa7f72fc-ca73-4686-b372-b67cd2d4ac98" />
+
+*Schedule Resources (FIFO de mercado)*
+<img alt="Diagrama en blanco - Página 1 (32)" src="https://github.com/user-attachments/assets/64b42e51-2722-40cf-a7ab-1eafdee54c39" />
+
+#### Disponibilidad
+
+*Heartbeat*
+<img alt="Diagrama en blanco - Página 1 (33)" src="https://github.com/user-attachments/assets/2ede12cf-585b-4720-904a-26a0462f1983" />
+
+*Condition Monitoring con Monitoreo de Logs*
+<img alt="Diagrama en blanco - Página 1 (35)" src="https://github.com/user-attachments/assets/4d402b81-5afd-4c77-8a90-344446ae21af" />
+
+*Active Redundancy*
+<img alt="Diagrama en blanco - Página 1 (36)" src="https://github.com/user-attachments/assets/7fa26bd8-12da-4cf1-ace3-acc2ed8b8cfd" />
+
+#### Seguridad
+
+*Encrypt Data*
+<img alt="Diagrama en blanco - Página 1 (37)" src="https://github.com/user-attachments/assets/1abde9d1-74dd-4efe-adb6-41a07d872ade" />
+
+*Detect Intrusion & Audit Trail*
+<img alt="Diagrama en blanco - Página 1 (39)" src="https://github.com/user-attachments/assets/796c513a-328c-491d-8628-ce7515c3c852" />
+
+#### Mantenibilidad
+
+*Use An Intermediary*
+<img alt="Diagrama en blanco - Página 1 (41)" src="https://github.com/user-attachments/assets/4266e66c-76f7-4966-b196-39a5bf1523bf" />
+
+#### Interoperabilidad
+
+*Discover Service & Tailor Interface*
+
+<img  alt="Diagrama en blanco - Página 1 (43)" src="https://github.com/user-attachments/assets/4e511d8d-6fb5-4069-9983-0b79047d2ab6" />
+
+
 
 ### 👤 Diagramas de Casos de Uso
 Representación de las funciones del sistema y los actores que interactúan con él.

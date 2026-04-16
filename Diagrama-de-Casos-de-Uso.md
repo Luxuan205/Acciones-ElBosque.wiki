@@ -24,41 +24,6 @@ El ecosistema está compuesto por los siguientes roles que interactúan con la p
 * **Miembro de la Junta Directiva:** Rol de consulta estratégica para reportes y rendimiento.
 
 ---
-
-## ⚙️ Casos de Uso por Módulos
-
-### 🛒 1. Operaciones y Mercado (Trading)
-Funcionalidades dedicadas a la compra, venta y visualización de activos.
-* **Generar Orden de Mercado:** Permite solicitar una operación en el sistema.
-* **Comprar Acciones:** Flujo de adquisición (extiende de la generación de la orden).
-* **Consultar Órdenes de Mercado / Historial:** Seguimiento de las solicitudes de inversión.
-* **Consultar Información de Mercado / Mercados:** Acceso a datos financieros (incluye la consulta general de mercados).
-
-### 👤 2. Gestión de Usuario y Cuenta
-Operaciones básicas de acceso y personalización para los clientes.
-* **Registrarse en el Sistema:** Creación de nuevas cuentas.
-* **Iniciar Sesión / Cerrar Sesión:** Gestión de autenticación y seguridad en la plataforma.
-* **Consultar Portafolio:** Visualización del estado actual de las inversiones.
-* **Gestionar Watchlist:** Configuración de listas de seguimiento de activos favoritos.
-* **Configurar Notificaciones:** Gestión de alertas y avisos del sistema.
-* **Obtener Suscripción Premium:** Proceso de mejora de cuenta para acceder a mejores características.
-
-### 🛡️ 3. Auditoría y Cumplimiento
-Procesos orientados a mantener la plataforma dentro del marco legal y seguro.
-* **Recibir Alertas de Cumplimiento:** Notificaciones automáticas ante eventos inusuales.
-* **Consultar Registro de Auditoría:** Permite al área legal inspeccionar las acciones del sistema.
-* **Filtrar Registros de Auditoría:** Sub-función para acotar búsquedas de control.
-
-### 💻 4. Administración y Reportes
-Herramientas exclusivas para la gestión de la plataforma y toma de decisiones.
-* **Ver Dashboard Administrativo:** Panel centralizado de métricas e indicadores.
-* **Gestionar Usuarios del Sistema:** Alta, baja y modificación de cuentas.
-* **Ver Estado de Mercados / Configurar Mercados:** Control operativo de las bolsas y sus parámetros.
-* **Configurar Parámetros Globales:** Ajustes técnicos generales de la aplicación.
-* **Generar Reportes / Consultar Rendimiento:** Extracción de datos para análisis estratégicos.
-
----
-
 ## 📌 Convenciones del Diagrama
 * `<<include>>`: Relación que indica que un caso de uso es obligatorio para la ejecución de otro (ej. Consultar Información requiere Consultar Mercados).
 * `<<extend>>`: Relación que indica un flujo opcional o condicional que añade pasos al caso de uso base.

@@ -29,7 +29,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 
 * [Estilo Arquitectónico Seleccionado]
 * [Diagramas de Arquitectura (Modelo C4 & UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagramas-de-Arquitectura)
-* [Prototipos de Interfaz (Mockups)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Prototipos-de-Interfaz-(Mockups))
+* [Prototipos de Interfaz (Mockups)(https://www.figma.com/make/aIjru4ve2IrNDavLhh7mTS/Mockup?t=gKlDwpLwwlB3w9H1-1&preview-route=%2Finversionista)
 
 ### 💻 3. Implementación y DevOps
 * [Estrategia de Ramas en Git (Gitflow Básico)]

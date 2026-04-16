@@ -32,6 +32,8 @@ Representación de arquitectura física de un sistema de software.
 *Introduce Concurrency (Vista de Concurrencia)*
 <img alt="Diagrama en blanco - Página 1 (30)" src="https://github.com/user-attachments/assets/8d7174b3-52af-4d0e-a2e7-acc7cd5e22cb" />
 
+*Maintain Multiple Copies of Data*
+<img alt="Diagrama en blanco - Página 1 (44)" src="https://github.com/user-attachments/assets/52367ed3-3d3d-47fd-9886-1b1cee6d0668" />
 
 
 ### 🔌Diagrama de Componentes UML
@@ -43,8 +45,6 @@ Representación de los componentes de un sistema y la lógica de interacción en
 *Bound Execution Time con Circuit Breaker*
 <img alt="Diagrama en blanco - Página 1 (28)" src="https://github.com/user-attachments/assets/4caee896-7e5e-449d-8b16-25f640b32b16" />
 
-*Maintain Multiple Copies of Data*
-<img alt="Diagrama en blanco - Página 1 (31)" src="https://github.com/user-attachments/assets/aa7f72fc-ca73-4686-b372-b67cd2d4ac98" />
 
 *Schedule Resources (FIFO de mercado)*
 <img alt="Diagrama en blanco - Página 1 (32)" src="https://github.com/user-attachments/assets/64b42e51-2722-40cf-a7ab-1eafdee54c39" />

@@ -26,7 +26,6 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 
 ### 🏛️ 2. Diseño y Arquitectura
 * [Escenarios de Calidad y Tácticas de Arquitectura](https://github.com/user-attachments/files/26772949/Escenarios.de.Calidad.1.docx)
-* [Estilo Arquitectónico Seleccionado]
 * [Diagramas de Arquitectura (Modelo C4 & UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagramas-de-Arquitectura)
 * [Prototipos de Interfaz](https://area-seed-29669081.figma.site/)
 

@@ -35,7 +35,8 @@ Representación de los componentes de un sistema y la lógica de interacción en
 #### Rendimiento
 
 *Bound Execution Time con Circuit Breaker*
-<img alt="Diagrama en blanco - Página 1 (28)" src="https://github.com/user-attachments/assets/4caee896-7e5e-449d-8b16-25f640b32b16" />
+<img  alt="Diagrama en blanco - Página 1 (46)" src="https://github.com/user-attachments/assets/5aee9715-050e-42ae-b5c7-e64dae052385" />
+
 
 
 *Schedule Resources (FIFO de mercado)*

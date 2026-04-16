@@ -23,7 +23,8 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 
 
 ### 🏛️ 2. Diseño y Arquitectura
-* [Escenarios de Calidad y Tácticas de Arquitectura](https://github.com/user-attachments/files/26717424/Escenarios.de.Calidad.1.docx)
+* [Escenarios de Calidad y Tácticas de Arquitectura](https://github.com/user-attachments/files/26772949/Escenarios.de.Calidad.1.docx)
+
 
 
 * [Estilo Arquitectónico Seleccionado]

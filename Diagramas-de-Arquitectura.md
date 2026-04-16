@@ -95,10 +95,8 @@ Muestra la interacción entre objetos en un orden secuencial de tiempo.
 ## 🗄️ Modelos de Datos
 Muestran la manera en la cual se organizan y relacionan los datos en las bases de datos.
 
-### MER
-Modela las entidades de un sistema y sus relaciones.
-* 🔗 [Ver Modelo Entidad Relacion]
 
 ### MR
 Modela las tablas de una base de datos y las relaciones existentes entre estas.
-* 🔗 [Ver Modelo Relacional]
+* 🔗 [Ver Modelo Relacional](https://github.com/user-attachments/files/26789207/Relacional.pdf)
+

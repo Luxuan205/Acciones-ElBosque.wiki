@@ -67,7 +67,8 @@ Representación de los componentes de un sistema y la lógica de interacción en
 
 *Discover Service & Tailor Interface*
 
-<img  alt="Diagrama en blanco - Página 1 (43)" src="https://github.com/user-attachments/assets/4e511d8d-6fb5-4069-9983-0b79047d2ab6" />
+<img alt="Diagrama en blanco - Página 1 (45)" src="https://github.com/user-attachments/assets/d8548a3e-a49f-4430-8f52-17b2caf01cbd" />
+
 
 
 

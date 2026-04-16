@@ -45,7 +45,8 @@ Representación de arquitectura física de un sistema de software.
 
 ### 🔌Diagrama de Componentes UML
 Representación de los componentes de un sistema y la lógica de interacción entre estos.
-* 🔗 [Ver Diagrama de Componentes](https://github.com/user-attachments/files/26758224/Diagrama.en.blanco.-.Pagina.1.1.pdf)
+* 🔗 [Ver Diagrama de Componentes](https://github.com/user-attachments/files/26772401/Diagrama.en.blanco.-.Pagina.1.4.pdf)
+
 
 #### Rendimiento
 

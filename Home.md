@@ -19,7 +19,7 @@ Este espacio contiene el registro detallado de todo el proceso de ingeniería de
 * [Procesos de Negocio - BPMN](https://github.com/Luxuan205/Acciones-ElBosque/wiki/BPMN-%E2%80%90-Procesos-de-Negocio)
 * [Requerimientos Funcionales y No Funcionales](https://github.com/user-attachments/files/26469554/requerimientos_acciones_elbosque.1.docx)
 * [Modelización de Casos de Uso (UML)](https://github.com/Luxuan205/Acciones-ElBosque/wiki/Diagrama-de-Casos-de-Uso)
-* [Product & Sprint Backlog (Historias de Usuario y Estimaciones)](https://github.com/user-attachments/files/26545140/historias_usuario_acciones_elbosque.docx)
+* [Product & Sprint Backlog (Historias de Usuario y Estimaciones)](https://unbosque-team-xel79tps.atlassian.net/jira/software/projects/AB/boards/34)
 
 
 ### 🏛️ 2. Diseño y Arquitectura

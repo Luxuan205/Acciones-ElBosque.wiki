@@ -28,6 +28,10 @@ Modelado estándar para especificar, visualizar y documentar los artefactos del 
 Representación de arquitectura física de un sistema de software.
 * 🔗 [Ver Diagrama de Despliegue](https://github.com/user-attachments/files/26491011/Diagrama.de.Despliegue.2.pdf)
 
+### Rendimiento
+*Introduce Concurrency (Vista de Concurrencia)*
+<img alt="Diagrama en blanco - Página 1 (29)" src="https://github.com/user-attachments/assets/a06346cc-4d88-42d5-bdf6-e1bbe0c7ebd8" />
+
 
 ### 🔌Diagrama de Componentes UML
 Representación de los componentes de un sistema y la lógica de interacción entre estos.

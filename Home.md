@@ -68,5 +68,3 @@ Documento que describe los atributos de calidad del sistema (QA), los escenarios
 📄 [`Escenarios_Calidad_Tacticas.docx`](../blob/main/docs/Diseño/Escenarios_Calidad_Tacticas.docx)
 
 ---
-
-*Última actualización: Abril 2026 — Sprint 1*
